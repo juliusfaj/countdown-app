@@ -5,7 +5,7 @@ const hoursContainer = document.querySelector(".hours");
 const minutesContainer = document.querySelector(".minutes");
 const secondsContainer = document.querySelector(".seconds");
 
-let futureDate = new Date(2024, 0, 1, 0, 0, 0);
+let futureDate = new Date(2025, 0, 1, 0, 0, 0);
 
 const futureDay = futureDate.getDay();
 const futureHour = futureDate.getHours();
